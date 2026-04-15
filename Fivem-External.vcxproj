@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{12505b36-a5f2-4eea-9e07-15f9d142bfd9}</ProjectGuid>
+    <RootNamespace>FivemExternal</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>Fivem-External</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <IncludePath>$(SolutionDir)$(ProjectName)\;$(SolutionDir)$(ProjectName)\FrameWork\Dependencies\DirectX\Include\;$(ProjectDir)Authentication\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)$(ProjectName)\FrameWork\Dependencies\DirectX\Lib\;$(ProjectDir)Authentication\lib;$(LibraryPath)</LibraryPath>
+    <TargetName>svchost</TargetName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LibraryPath>$(SolutionDir)$(ProjectName)\FrameWork\Dependencies\DirectX\Lib\;$(ProjectDir)Authentication\lib;$(LibraryPath)</LibraryPath>
+    <IncludePath>$(SolutionDir)$(ProjectName)\;$(SolutionDir)$(ProjectName)\FrameWork\Dependencies\DirectX\Include\;$(ProjectDir)Authentication\include;$(IncludePath)</IncludePath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_WINDOWS;_CRT_SECURE_NO_WARNINGS;IMGUI_DEFINE_MATH_OPERATORS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <DisableSpecificWarnings>4005;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>dwmapi.lib;d3d11.lib;d3dx11.lib;ntdll.lib;winhttp.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <UACUIAccess>false</UACUIAccess>
+      <UACExecutionLevel>HighestAvailable</UACExecutionLevel>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_WINDOWS;_CRT_SECURE_NO_WARNINGS;IMGUI_DEFINE_MATH_OPERATORS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <DisableSpecificWarnings>4005;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>dwmapi.lib;d3d11.lib;d3dx11.lib;ntdll.lib;winhttp.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <UACUIAccess>false</UACUIAccess>
+      <UACExecutionLevel>RequireAdministrator</UACExecutionLevel>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="Cheat\Cheat.cpp" />
+    <ClCompile Include="Cheat\ConfigSystem.cpp" />
+    <ClCompile Include="Cheat\Features\Misc\ip.cpp" />
+    <ClCompile Include="Cheat\Features\Troll\resources.cpp" />
+    <ClCompile Include="Cheat\Features\Troll\TazePlayer.cpp" />
+    <ClCompile Include="Cheat\Features\LegitBot\AimBot.cpp" />
+    <ClCompile Include="Cheat\Features\LegitBot\MagicBullet.cpp" />
+    <ClCompile Include="Cheat\Features\LegitBot\SilentAim.cpp" />
+    <ClCompile Include="Cheat\Features\LegitBot\TriggerBot.cpp" />
+    <ClCompile Include="Cheat\Features\Misc\Exploits.cpp" />
+    <ClCompile Include="Cheat\Features\Visuals\freecam.cpp" />
+    <ClCompile Include="Cheat\Features\Visuals\PlayerESP.cpp" />
+    <ClCompile Include="Cheat\Features\Visuals\VehicleESP.cpp" />
+    <ClCompile Include="Cheat\Features\Weapons.cpp" />
+    <ClCompile Include="Cheat\FivemSDK\Console.h" />
+    <ClCompile Include="Cheat\FivemSDK\Fivem.cpp" />
+    <ClCompile Include="Cheat\FivemSDK\FivemProcessUtil.hpp" />
+    <ClCompile Include="Cheat\FivemSDK\FivemProcessList.hpp" />
+    <ClCompile Include="Fivem-External.cpp" />
+    <ClCompile Include="FrameWork\Dependencies\ImGui\imgui.cpp" />
+    <ClCompile Include="FrameWork\Dependencies\ImGui\imgui_draw.cpp" />
+    <ClCompile Include="FrameWork\Dependencies\ImGui\imgui_edited.cpp" />
+    <ClCompile Include="FrameWork\Dependencies\ImGui\imgui_impl_dx11.cpp" />
+    <ClCompile Include="FrameWork\Dependencies\ImGui\imgui_impl_win32.cpp" />
+    <ClCompile Include="FrameWork\Dependencies\ImGui\imgui_tables.cpp" />
+    <ClCompile Include="FrameWork\Dependencies\ImGui\imgui_widgets.cpp" />
+    <ClCompile Include="FrameWork\Render\Assets.cpp" />
+    <ClCompile Include="FrameWork\Render\GlobalKeyboardInput.cpp" />
+    <ClCompile Include="FrameWork\Render\Interface.cpp" />
+    <ClCompile Include="FrameWork\Render\Overlay.cpp" />
+    <ClCompile Include="FrameWork\Utilities\Memory.cpp" />
+    <ClCompile Include="FrameWork\Utilities\Misc.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\MiniOS\Desktop\lua.hpp" />
+    <ClInclude Include="Cheat\Cheat.hpp" />
+    <ClInclude Include="Cheat\ConfigSystem.hpp" />
+    <ClInclude Include="Cheat\Features\Troll\menu2.cpp" />
+    <ClInclude Include="Cheat\Features\LegitBot\AimBot.hpp" />
+    <ClInclude Include="Cheat\Features\LegitBot\MagicBullet.hpp" />
+    <ClInclude Include="Cheat\Features\LegitBot\SilentAim.hpp" />
+    <ClInclude Include="Cheat\Features\LegitBot\TriggerBot.hpp" />
+    <ClInclude Include="Cheat\Features\Misc\Exploits.hpp" />
+    <ClInclude Include="Cheat\Features\Visuals\freecam.hpp" />
+    <ClInclude Include="Cheat\Features\Visuals\PlayerESP.hpp" />
+    <ClInclude Include="Cheat\Features\Visuals\VehicleESP.hpp" />
+    <ClInclude Include="Cheat\FivemSDK\Classes.hpp" />
+    <ClInclude Include="Cheat\FivemSDK\Fivem.hpp" />
+    <ClInclude Include="Cheat\FivemSDK\GTADefines.hpp" />
+    <ClInclude Include="Cheat\FivemSDK\Offsets.hpp" />
+    <ClInclude Include="Cheat\FivemSDK\resource.h" />
+    <ClInclude Include="Cheat\Options.hpp" />
+    <ClInclude Include="FrameWork\auth.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\base64\Base64.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\audiodefs.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\comdecl.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\D2D1.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\D2D1Helper.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\D2DBaseTypes.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\D2Derr.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\D3D10.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\D3D10effect.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\d3d10misc.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\d3d10sdklayers.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\D3D10shader.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\D3D10_1.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\D3D10_1shader.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\D3D11.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\D3D11SDKLayers.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\D3D11Shader.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\d3d9.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\d3d9caps.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\d3d9types.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\D3Dcommon.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\D3Dcompiler.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\D3DCSX.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\D3DX10.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\d3dx10async.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\D3DX10core.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\D3DX10math.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\D3DX10mesh.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\D3DX10tex.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\D3DX11.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\D3DX11async.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\D3DX11core.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\D3DX11tex.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\d3dx9.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\d3dx9anim.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\d3dx9core.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\d3dx9effect.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\d3dx9math.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\d3dx9mesh.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\d3dx9shader.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\d3dx9shape.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\d3dx9tex.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\d3dx9xof.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\Dcommon.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\dinput.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\dinputd.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\dsconf.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\dsetup.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\dsound.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\DWrite.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\dxdiag.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\DxErr.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\dxfile.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\DXGI.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\DXGIFormat.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\DXGIType.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\dxsdkver.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\gameux.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\PIXPlugin.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\rmxfguid.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\rmxftmpl.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\rpcsal.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\X3DAudio.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\xact3.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\xact3d3.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\xact3wb.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\XAPO.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\XAPOBase.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\XAPOFX.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\XAudio2.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\XAudio2fx.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\XDSP.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\XInput.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\xma2defs.h" />
+    <ClInclude Include="FrameWork\Dependencies\DirectX\Include\xnamath.h" />
+    <ClInclude Include="FrameWork\Dependencies\ImGui\imgui.h" />
+    <ClInclude Include="FrameWork\Dependencies\ImGui\imgui_edited.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\ImGui\imgui_impl_dx11.h" />
+    <ClInclude Include="FrameWork\Dependencies\ImGui\imgui_impl_win32.h" />
+    <ClInclude Include="FrameWork\Dependencies\ImGui\imgui_internal.h" />
+    <ClInclude Include="FrameWork\Dependencies\ImGui\imgui_settings.h" />
+    <ClInclude Include="FrameWork\Dependencies\ImGui\imstb_rectpack.h" />
+    <ClInclude Include="FrameWork\Dependencies\ImGui\imstb_textedit.h" />
+    <ClInclude Include="FrameWork\Dependencies\ImGui\imstb_truetype.h" />
+    <ClInclude Include="FrameWork\Dependencies\NlohmannJson.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\adl_serializer.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\byte_container_with_subtype.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\abi_macros.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\conversions\from_json.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\conversions\to_chars.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\conversions\to_json.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\exceptions.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\hash.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\input\binary_reader.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\input\input_adapters.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\input\json_sax.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\input\lexer.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\input\parser.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\input\position_t.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\iterators\internal_iterator.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\iterators\iteration_proxy.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\iterators\iterator_traits.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\iterators\iter_impl.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\iterators\json_reverse_iterator.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\iterators\primitive_iterator.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\json_custom_base_class.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\json_pointer.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\json_ref.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\macro_scope.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\macro_unscope.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\meta\call_std\begin.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\meta\call_std\end.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\meta\cpp_future.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\meta\detected.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\meta\identity_tag.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\meta\is_sax.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\meta\std_fs.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\meta\type_traits.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\meta\void_t.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\output\binary_writer.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\output\output_adapters.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\output\serializer.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\string_concat.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\string_escape.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\detail\value_t.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\json.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\json_fwd.hpp" />
+    <ClInclude Include="FrameWork\Dependencies\nlohmann\ordered_map.hpp" />
+    <ClInclude Include="FrameWork\FrameWork.hpp" />
+    <ClInclude Include="FrameWork\Math\Matrix4x4.hpp" />
+    <ClInclude Include="FrameWork\Math\Vectors\Vector2D.hpp" />
+    <ClInclude Include="FrameWork\Math\Vectors\Vector3D.hpp" />
+    <ClInclude Include="FrameWork\Math\Vectors\Vector4D.hpp" />
+    <ClInclude Include="FrameWork\Render\Assets\FontAwesome.hpp" />
+    <ClInclude Include="FrameWork\Render\Assets\FontInter.hpp" />
+    <ClInclude Include="FrameWork\Render\Assets\ImagesBytes.hpp" />
+    <ClInclude Include="FrameWork\Render\Assets.hpp" />
+    <ClInclude Include="FrameWork\Render\Assets\imfilebrowser.h" />
+    <ClInclude Include="FrameWork\Render\Assets\MenuFonts.hpp" />
+    <ClInclude Include="FrameWork\Render\Assets\Textures.hpp" />
+    <ClInclude Include="FrameWork\Render\GlobalKeyboardInput.hpp" />
+    <ClInclude Include="FrameWork\Render\Interface.hpp" />
+    <ClInclude Include="FrameWork\Render\Overlay.hpp" />
+    <ClInclude Include="FrameWork\Render\stb_image.h" />
+    <ClInclude Include="FrameWork\Security\LazyImporter.hpp" />
+    <ClInclude Include="FrameWork\Security\XorStr.hpp" />
+    <ClInclude Include="FrameWork\Utilities\Base64.hpp" />
+    <ClInclude Include="FrameWork\Utilities\Memory.hpp" />
+    <ClInclude Include="FrameWork\Utilities\Misc.hpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="FrameWork\Dependencies\DirectX\Include\D3DX10math.inl" />
+    <None Include="FrameWork\Dependencies\DirectX\Include\d3dx9math.inl" />
+    <None Include="FrameWork\Dependencies\DirectX\Include\D3DX_DXGIFormatConvert.inl" />
+    <None Include="FrameWork\Dependencies\DirectX\Include\xnamathconvert.inl" />
+    <None Include="FrameWork\Dependencies\DirectX\Include\xnamathmatrix.inl" />
+    <None Include="FrameWork\Dependencies\DirectX\Include\xnamathmisc.inl" />
+    <None Include="FrameWork\Dependencies\DirectX\Include\xnamathvector.inl" />
+    <None Include="FrameWork\Dependencies\filesystem" />
+  </ItemGroup>
+  <ItemGroup>
+    <Font Include="FrameWork\Render\Fonts\Inter-Black.otf" />
+    <Font Include="FrameWork\Render\Fonts\Inter-BlackItalic.otf" />
+    <Font Include="FrameWork\Render\Fonts\Inter-Bold.ttf" />
+    <Font Include="FrameWork\Render\Fonts\Inter-BoldItalic.otf" />
+    <Font Include="FrameWork\Render\Fonts\Inter-ExtraBold.otf" />
+    <Font Include="FrameWork\Render\Fonts\Inter-ExtraBoldItalic.otf" />
+    <Font Include="FrameWork\Render\Fonts\Inter-ExtraLight-BETA.otf" />
+    <Font Include="FrameWork\Render\Fonts\Inter-ExtraLightItalic-BETA.otf" />
+    <Font Include="FrameWork\Render\Fonts\Inter-Italic.otf" />
+    <Font Include="FrameWork\Render\Fonts\Inter-Light-BETA.otf" />
+    <Font Include="FrameWork\Render\Fonts\Inter-LightItalic-BETA.otf" />
+    <Font Include="FrameWork\Render\Fonts\Inter-Medium.otf" />
+    <Font Include="FrameWork\Render\Fonts\Inter-MediumItalic.otf" />
+    <Font Include="FrameWork\Render\Fonts\Inter-Regular.otf" />
+    <Font Include="FrameWork\Render\Fonts\Inter-SemiBold.otf" />
+    <Font Include="FrameWork\Render\Fonts\Inter-SemiBoldItalic.otf" />
+    <Font Include="FrameWork\Render\Fonts\Inter-Thin-BETA.otf" />
+    <Font Include="FrameWork\Render\Fonts\Inter-ThinItalic-BETA.otf" />
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="FrameWork\Dependencies\DirectX\Lib\d2d1.lib" />
+    <Library Include="FrameWork\Dependencies\DirectX\Lib\d3d10.lib" />
+    <Library Include="FrameWork\Dependencies\DirectX\Lib\d3d10_1.lib" />
+    <Library Include="FrameWork\Dependencies\DirectX\Lib\d3d11.lib" />
+    <Library Include="FrameWork\Dependencies\DirectX\Lib\d3d9.lib" />
+    <Library Include="FrameWork\Dependencies\DirectX\Lib\d3dcompiler.lib" />
+    <Library Include="FrameWork\Dependencies\DirectX\Lib\D3DCSX.lib" />
+    <Library Include="FrameWork\Dependencies\DirectX\Lib\D3DCSXd.lib" />
+    <Library Include="FrameWork\Dependencies\DirectX\Lib\d3dx10.lib" />
+    <Library Include="FrameWork\Dependencies\DirectX\Lib\d3dx10d.lib" />
+    <Library Include="FrameWork\Dependencies\DirectX\Lib\d3dx11.lib" />
+    <Library Include="FrameWork\Dependencies\DirectX\Lib\d3dx11d.lib" />
+    <Library Include="FrameWork\Dependencies\DirectX\Lib\d3dx9.lib" />
+    <Library Include="FrameWork\Dependencies\DirectX\Lib\d3dx9d.lib" />
+    <Library Include="FrameWork\Dependencies\DirectX\Lib\d3dxof.lib" />
+    <Library Include="FrameWork\Dependencies\DirectX\Lib\dinput8.lib" />
+    <Library Include="FrameWork\Dependencies\DirectX\Lib\dsound.lib" />
+    <Library Include="FrameWork\Dependencies\DirectX\Lib\dwrite.lib" />
+    <Library Include="FrameWork\Dependencies\DirectX\Lib\DxErr.lib" />
+    <Library Include="FrameWork\Dependencies\DirectX\Lib\dxgi.lib" />
+    <Library Include="FrameWork\Dependencies\DirectX\Lib\dxguid.lib" />
+    <Library Include="FrameWork\Dependencies\DirectX\Lib\X3DAudio.lib" />
+    <Library Include="FrameWork\Dependencies\DirectX\Lib\xapobase.lib" />
+    <Library Include="FrameWork\Dependencies\DirectX\Lib\xapobased.lib" />
+    <Library Include="FrameWork\Dependencies\DirectX\Lib\XAPOFX.lib" />
+    <Library Include="FrameWork\Dependencies\DirectX\Lib\XInput.lib" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="FrameWork\Dependencies\watermark.png" />
+    <Image Include="FrameWork\Render\logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="resources.rc" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets" />
+</Project>

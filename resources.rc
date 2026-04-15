@@ -1,0 +1,39 @@
+#include <windows.h>
+
+/* #define IDI_APP_ICON 101 */
+
+/* IDI_APP_ICON ICON "FrameWork/Dependencies/app.ico" */
+
+// Información del archivo
+1 VERSIONINFO
+FILEVERSION 9,47,67,56
+PRODUCTVERSION 01,00,00,01
+FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+FILEFLAGS 0x1L
+#else
+FILEFLAGS 0x0L
+#endif
+FILEOS 0x40004L
+FILETYPE 0x1L
+FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0" // Código de idioma y página de caracteres
+        BEGIN
+            VALUE "CompanyName", "Microsoft\0"
+            VALUE "FileDescription", "Proceso host para los servicios de Windows.\0"
+            VALUE "FileVersion", "10.0.26100.1\0"
+            VALUE "InternalName", "svchost.exe\0"
+            VALUE "LegalCopyright", "(C) Microsoft Corporation. All rights reserved.\0"
+            VALUE "OriginalFilename", "svchost.exe\0"
+            VALUE "ProductName", "Sistema operativo Microsoft\0"
+            VALUE "ProductVersion", "10.0.26100.1\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200 // Inglés de EE.UU.
+    END
+END
